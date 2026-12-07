@@ -37,7 +37,7 @@
         "pestphp/pest-plugin-type-coverage": "^5.0",
         "phpstan/extension-installer": "^1.4",
         "phpstan/phpstan-deprecation-rules": "^2.0.5",
-        "phpstan/phpstan-phpunit": "^2.1.4"
+        "phpstan/phpstan-phpunit": "^2.1.7"
     },
     "minimum-stability": "dev",
     "prefer-stable": true,
