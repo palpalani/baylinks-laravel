@@ -12,17 +12,12 @@
             "name": "palPalani",
             "email": "palani.p@gmail.com",
             "role": "Developer"
-        },
-        {
-            "name": "Prasanth",
-            "email": "prasanth.s@targetbay.com",
-            "role": "Developer"
         }
     ],
     "homepage": "https://github.com/palpalani/baylinks-laravel",
     "require": {
         "php": "^8.4",
-        "illuminate/contracts": "^10.0 || ^11.0 || ^12.0 || ^13.0",
+        "illuminate/contracts": "^12.0 || ^13.0",
         "saloonphp/saloon": "^4.5",
         "spatie/laravel-package-tools": "^1.93.3"
     },
