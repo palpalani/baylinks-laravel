@@ -32,7 +32,7 @@ This Laravel package provides an elegant, fluent interface to the [BayLinks](htt
 
 ## Features
 
-- **🎯 Type-Safe**: Full PHP 8.3+ type safety with PHPStan level 4 analysis
+- **🎯 Type-Safe**: Full PHP 8.5+ type safety with PHPStan level 4 analysis
 - **🚀 Modern Architecture**: Built on Saloon PHP for elegant HTTP client abstraction
 - **🔒 Secure**: Per-request API key authentication with built-in error handling
 - **🧪 Well-Tested**: Comprehensive test suite with Pest PHP
@@ -43,8 +43,8 @@ This Laravel package provides an elegant, fluent interface to the [BayLinks](htt
 
 ## Requirements
 
-- PHP 8.3 or higher
-- Laravel 10.x, 11.x, or 12.x
+- PHP 8.5 or higher
+- Laravel 12.x or 13.x
 - Composer 2.x
 
 ## Installation
